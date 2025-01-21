@@ -1,0 +1,21 @@
+--2025-01-16 17:57:15--  http://cs149.stanford.edu/cs149asstdata/all_graphs.tgz
+Resolving cs149.stanford.edu (cs149.stanford.edu)... 54.81.116.232
+Connecting to cs149.stanford.edu (cs149.stanford.edu)|54.81.116.232|:80... connected.
+HTTP request sent, awaiting response... 301 Moved Permanently
+Location: https://cs149.stanford.edu/cs149asstdata/all_graphs.tgz [following]
+--2025-01-16 17:57:15--  https://cs149.stanford.edu/cs149asstdata/all_graphs.tgz
+Connecting to cs149.stanford.edu (cs149.stanford.edu)|54.81.116.232|:443... connected.
+HTTP request sent, awaiting response... 301 Moved Permanently
+Location: http://35.227.169.186/cs149/cs149asstdata/all_graphs.tgz [following]
+--2025-01-16 17:57:17--  http://35.227.169.186/cs149/cs149asstdata/all_graphs.tgz
+Connecting to 35.227.169.186:80... connected.
+HTTP request sent, awaiting response... 301 Moved Permanently
+Location: https://gfxcourses.stanford.edu/cs149/cs149asstdata/all_graphs.tgz [following]
+--2025-01-16 17:57:17--  https://gfxcourses.stanford.edu/cs149/cs149asstdata/all_graphs.tgz
+Resolving gfxcourses.stanford.edu (gfxcourses.stanford.edu)... 35.227.169.186
+Connecting to gfxcourses.stanford.edu (gfxcourses.stanford.edu)|35.227.169.186|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 3173503404 (3.0G) [application/x-gzip]
+Saving to: ‘all_graphs.tgz’
+
+all_graphs.tgz                0%[                                          ]   3.08M  30.3KB/s    eta 18h 44mall_graphs.tgz                0%[                                          ]   3.08M  27.9KB/s    eta 18h 44mall_graphs.tgz                0%[                                          ]   3.11M  29.0KB/s    eta 18h 59mall_graphs.tgz                0%[                                          ]   3.11M  26.8KB/s    eta 18h 59mall_graphs.tgz                0%[                                          ]   3.12M  26.6KB/s    eta 19h 25mall_graphs.tgz                0%[                                          ]   3.12M  24.7KB/s    eta 19h 25mall_graphs.tgz                0%[                                          ]   3.14M  24.8KB/s    eta 19h 41mall_graphs.tgz                0%[                                          ]   3.14M  23.1KB/s    eta 19h 41mall_graphs.tgz                0%[                                          ]   3.16M  24.8KB/s    eta 19h 56mall_graphs.tgz                0%[                                          ]   3.17M  24.9KB/s    eta 19h 56mall_graphs.tgz                0%[                                          ]   3.19M  24.8KB/s    eta 20h 6m all_graphs.tgz                0%[                                          ]   3.20M  24.8KB/s    eta 20h 6m all_graphs.tgz                0%[                                          ]   3.20M  23.2KB/s    eta 20h 25mall_graphs.tgz                0%[                                          ]   3.22M  23.2KB/s    eta 20h 25mall_graphs.tgz                0%[                                          ]   3.23M  22.7KB/s    eta 20h 33mall_graphs.tgz                0%[                                          ]   3.23M  21.3KB/s    eta 20h 33mall_graphs.tgz                0%[                                          ]   3.25M  20.9KB/s    eta 20h 51mall_graphs.tgz                0%[                                          ]   3.25M  19.7KB/s    eta 20h 51mall_graphs.tgz                0%[                                          ]   3.27M  19.4KB/s    eta 21h 11mall_graphs.tgz                0%[                                          ]   3.27M  18.4KB/s    eta 21h 11m
