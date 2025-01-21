@@ -1,0 +1,10 @@
+---------------------------------------------------------
+Found 1 CUDA devices
+Device 0: NVIDIA GeForce RTX 2070 with Max-Q Design
+   SMs:        36
+   Global mem: 8192 MB
+   CUDA Cap:   7.5
+---------------------------------------------------------
+Array size: 40000000
+Student GPU time: 73.853 ms
+Find_repeats outputs are correct!
